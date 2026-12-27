@@ -177,6 +177,28 @@ This is a short description of the Magma code that imports the database of all r
 
 * ``load "ImportSkeletons.mgm";``
 
-  Requires also: Skeletons-3000.txt, SPSkeletons-3000.txt
+  Requires also: Skeletons-3000-sparse6.txt, PlhSkeletons-3000.txt
 
-  Builds two double sequences, Sk and PlhSk. The first contains the simplifications of all the graphs on up to 3000 edges that embed as rotary maps. The second contains all the graphs on up to 3000 edges that embed as polyhedral rotary maps (intersection of two faces is either empty, a vertex or an edge). Sk[n,k] returns the $k$-th graph on $n$ vertices. Similarly for the PlhSk[n,k].
+  Do not change these two files, and do not save them again with another program: the graphs are recognised by their order in the file.
+
+  Imports the skeletons (underlying graphs) of all rotary maps (fully regular on orientable and non-orientable surfaces as well as chiral) with at most 3000 edges. The names Sk$(n;i)$ and PlhSk$(n;i)$ of the graphs are the same as in the [excel file with the skeletons](../skeletons/Skeletons_1-3000.xlsx), where one can also find the names of the maps with a given skeleton. Upon executing this command, the following sequences become available:
+
+  * ``Sk[n,i];``
+
+    The $i$-th graph on $n$ vertices among the simplifications of the skeletons of all rotary maps with at most 3000 edges, as a simple graph. The number of such graphs on $n$ vertices is ``#Sk[n]``. The skeleton with the name Sk$(n;i)^t$ is obtained from this graph by replacing every edge by $t$ parallel edges. (When $n=1$, the parameter $t$ is the number of loops attached to the vertex.)
+
+  * ``PlhSk[n,i];``
+
+    The $i$-th graph on $n$ vertices among the skeletons of all polyhedral rotary maps with at most 3000 edges (a map is polyhedral provided that its skeleton is a simple graph and that every two distinct faces meet in a vertex, an edge, or they don't meet at all). The number of such graphs on $n$ vertices is ``#PlhSk[n]``.
+
+  * ``PlhOgenus[n,i];``
+
+    The sequence of the genera of the polyhedral orientable regular maps with at most 3000 edges and with skeleton PlhSk[n,i].
+
+  * ``PlhNgenus[n,i];``
+
+    The sequence of the genera of the polyhedral non-orientable regular maps with at most 3000 edges and with skeleton PlhSk[n,i].
+
+  * ``PlhCgenus[n,i];``
+
+    The sequence of the genera of the polyhedral chiral maps with at most 3000 edges and with skeleton PlhSk[n,i].

@@ -1,6 +1,10 @@
 # Census of the skeletons: description of the columns
 
-This is a description of the columns of the spreadsheet Skeletons\_1-3000.xlsx, which contains the skeletons (underlying graphs) of all rotary maps with at most 3000 edges.
+This is a description of the columns of the spreadsheet Skeletons\_1-3000.xlsx, which contains the skeletons (underlying graphs) of all rotary maps with at most 3000 edges, including the maps with one edge. The spreadsheet has the same descriptions in its last sheet.
+
+The graphs themselves are in the [Magma package](../byEdges/MagmaPackageDescription.html) for skeletons: Sk(n;i) is Sk[n,i] and PlhSk(n;i) is PlhSk[n,i] there.
+
+A rotary map is polyhedral if its skeleton has no loops and no parallel edges, every face is bounded by a cycle, and any two distinct faces meet in the empty set, in a single vertex, or in a single edge with its two end-vertices.
 
 ## Sheet Skeletons
 
@@ -32,7 +36,7 @@ This is a description of the columns of the spreadsheet Skeletons\_1-3000.xlsx, 
 
 **``ETcubic``**: The name CAT[n;i] of the simple graph Sk(n;i) in the census of cubic arc-transitive graphs, if the graph is cubic.
 
-**``O-genus``**: The genera of the orientable regular maps with this skeleton, separated by single spaces.
+**``O-genus``**: The genera of the orientable regular maps with this skeleton, separated by single spaces. Every genus is given only once.
 
 **``N-genus``**: The genera of the non-orientable regular maps with this skeleton.
 
@@ -42,11 +46,11 @@ This is a description of the columns of the spreadsheet Skeletons\_1-3000.xlsx, 
 
 **``NM``**: The names of the non-orientable regular maps with this skeleton.
 
-**``CM``**: The names of the chiral maps with this skeleton.
+**``CM``**: The names of the chiral maps with this skeleton. A map and its mirror image have the same skeleton and two names, and both names are given.
 
 ## Sheet PolyhedralSkeletons
 
-**``PlhSk``**: The name PlhSk(n;i) of the graph, number i among the skeletons with n vertices of polyhedral rotary maps. Such a skeleton is a simple graph. This sheet has the graphs that are the skeletons of at least one polyhedral map.
+**``PlhSk``**: The name PlhSk(n;i) of the graph, number i among the skeletons with n vertices of polyhedral rotary maps. Such a skeleton is a simple graph. This sheet has the graphs that are the skeletons of at least one polyhedral map with at most 3000 edges.
 
 **``Name``**: The name Sk(n;i) of the same graph in the sheet Skeletons.
 
@@ -63,3 +67,13 @@ This is a description of the columns of the spreadsheet Skeletons\_1-3000.xlsx, 
 **``CM``**: The names of the polyhedral chiral maps with this skeleton.
 
 The other columns are the same as in the sheet Skeletons.
+
+## Sheet PerEdges
+
+**``#E``**: The number of edges.
+
+**``skeletons``**: The number of skeletons with this number of edges, that is, of rows of the sheet Skeletons.
+
+**``simple``**: How many of them are simple graphs.
+
+**``polyhedral``**: How many of them are skeletons of polyhedral maps.
