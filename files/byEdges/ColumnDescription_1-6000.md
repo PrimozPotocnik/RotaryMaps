@@ -92,15 +92,17 @@ A regular map is given by its automorphism group A = &lt;a,b,c&gt;, where a, b, 
 
 ## OrientableRegularMaps\_3001-6000.xlsx
 
-All orientable regular maps with 3001 to 6000 edges. "Y" means yes and "N" means no.
+All orientable regular maps with 3001 to 6000 edges. The columns are the same, and in the same order, as in the file RegularMaps\_1-3000.xlsx. "Y" means yes and "N" means no.
 
-A regular map is given by its automorphism group A = &lt;a,b,c&gt;, where a, b, c are involutions, ac = ca and a is not equal to c. Its vertices, edges and faces are the right cosets of &lt;b,c&gt;, &lt;a,c&gt; and &lt;a,b&gt;, two of them being incident if they intersect; R = ab is the rotation of a face and S = bc the rotation about a vertex, p = |R|, q = |S| and r = |abc|. The dual map is (c,b,a), and the Petrie dual is (ac,b,c). The operators in the column self are Du (dual), Pe (Petrie dual), Op = Du Pe Du = Pe Du Pe, Tr(M) = Pe(Du(M)) and iT(M) = Du(Pe(M)).
+A regular map is given by its automorphism group A = &lt;a,b,c&gt;, where a, b, c are involutions, ac = ca and a is not equal to c. Its vertices, edges and faces are the right cosets of &lt;b,c&gt;, &lt;a,c&gt; and &lt;a,b&gt;, two of them being incident if they intersect; R = ab is the rotation of a face and S = bc the rotation about a vertex, p = |R|, q = |S| and r = |abc|. The dual map is (c,b,a), and the Petrie dual is (ac,b,c). The operators in the column self are Du (dual), Pe (Petrie dual), Op = Du Pe Du = Pe Du Pe, Tr(M) = Pe(Du(M)) and iT(M) = Du(Pe(M)). For an integer j coprime to q, the hole operator H\_j maps the map to the map given by a, S^j c, c, with the rotations R S^(1-j) and S^j; the vertices and the edges stay the same, and H\_i(H\_j(M)) = H\_ij(M). The exponent group ExpGrp(M) is the subgroup of all j in the group U(q) of units modulo q such that H\_j(M) is isomorphic to M.
 
 ### Sheet OrientableRegularMaps
 
 **``ID``**: The name RM[E;k] of the map, where E is the number of edges. For E &gt; 3000 only the orientable maps have names.
 
 **``genus``**: The genus of the surface: 1 - chi/2.
+
+**``O/N``**: Always "O" in this file: the map is orientable.
 
 **``chi``**: The Euler characteristic |V| - |E| + |F|.
 
@@ -134,6 +136,12 @@ A regular map is given by its automorphism group A = &lt;a,b,c&gt;, where a, b, 
 
 **``iT``**: The dual of the Petrie dual.
 
+**``|U(q):ExpGrp|``**: The index of the exponent group ExpGrp(M) in U(q). It is the number of different maps among the maps H\_j(M), where j is coprime to q.
+
+**``Hj``**: The images of the map under the hole operators H\_j, for the elements j of a set of generators of U(q). An entry j:k means that H\_j(M) = RM[E;k], where E is the number of edges of the map. The entries are in increasing order of j. The generators j with H\_j(M) = M are left out, so the entry is empty if ExpGrp(M) = U(q). All other images can be found with the rule H\_i(H\_j(M)) = H\_ij(M).
+
+**``Cover``**: Always empty in this file. In the file RegularMaps\_1-3000.xlsx: the orientable double cover of a non-orientable map.
+
 **``Quot``**: The non-orientable regular maps whose orientable double cover is this map, separated by single spaces (often none). They have |E|/2 edges and are in the file RegularMaps\_1-3000.xlsx.
 
 **``plt``**: "Y" if the map is polytopal: no vertex appears more than once on the boundary walk of a face. Equivalently, the intersection of &lt;a,b&gt; and &lt;b,c&gt; is &lt;b&gt;.
@@ -143,6 +151,14 @@ A regular map is given by its automorphism group A = &lt;a,b,c&gt;, where a, b, 
 **``CayA``**: "Y" if the automorphism group A has a subgroup acting regularly on the vertices of the map.
 
 **``CayA+``**: "Y" if the rotation group &lt;ab,bc&gt; has a subgroup acting regularly on the vertices of the map.
+
+**``Ind``**: The number of automorphisms of the skeleton (as a simple graph) divided by the number of those that are induced by automorphisms of the map, as a product of prime powers, for example 2^4\*3\*7. Always empty in this file, because |E| &gt; 3000.
+
+**``Sk``**: The skeleton Sk(n;i)^m: the simple graph Sk(n;i) with every edge replaced by m parallel edges, where ^1 is omitted. For a map with one vertex: Sk(1;1)^m, where m = |E| is the number of loops. The graphs are described in the file Skeletons\_1-3000.xlsx. Always empty in this file, because |E| &gt; 3000.
+
+**``SkName``**: One name of the skeleton: a name of the simple graph Sk(n;i), for example Petersen, K\_{4,4} or {4,4}\_{3,2}, followed by ^{m} if the multiplicity m is larger than 1: C\_4^{3} is the cycle C\_4 with every edge replaced by 3 parallel edges (not a power of the cycle), and K\_1^{4} is one vertex with 4 loops. A name with several parts is put in brackets first, as in (K\_{5,5}-5K\_2)^{2}. Empty if we have no name. The names are explained in the file Skeletons\_1-3000.xlsx. Always empty in this file, because |E| &gt; 3000.
+
+**``PlhSk``**: If the map is polyhedral: the name PlhSk(n;i) of its skeleton in the list of the skeletons of polyhedral maps (sheet PolyhedralSkeletons of the file Skeletons\_1-3000.xlsx). Otherwise empty. Always empty in this file, because |E| &gt; 3000.
 
 **``ByGenusName``**: The name in the census of rotary maps by genus: Rg.k, followed by \* for the dual of the map with this name. Empty if the genus is outside the range of that census (2 to 1501). In a filter or search of Excel, type ~\* for the star, because \* alone stands for any text.
 
