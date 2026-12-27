@@ -32,7 +32,7 @@ jobs:
       - name: Setup python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12.3' # install the python version needed
+          python-version: '3.12' # the newest available 3.12.x (an exact version may be missing on a newer ubuntu image)
 
       - name: Install python packages
         run: |
