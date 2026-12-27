@@ -1,6 +1,6 @@
 # Census by genus: description of the columns
 
-This is a description of the columns of the spreadsheet ByGenus\_2-1501.xlsx, which contains all orientable regular maps and all chiral maps of genus 2 to 1501, and all regular maps on non-orientable surfaces of genus 3 to 1502. A map, its dual and (chiral maps) their mirror images have only one row, that of the map with p &lt;= q. For the dual, exchange p and q, |V| and |F|, mV and mF, Pe and Tr, Op and iT; the columns with \* in their names are about the dual; all other columns are the same for the dual, or follow from it: every map in the columns Quot, Cover, ReflQuot, SmQuot and SmCov has to be replaced by its dual. "Y" means yes and "N" means no. The maps with one edge, which have genus 0 or 1, are in the sheet OneEdge.
+This is a description of the columns of the spreadsheet ByGenus\_2-1501.xlsx, which contains all orientable regular maps and all chiral maps of genus 2 to 1501, and all regular maps on non-orientable surfaces of genus 3 to 1502. A map, its dual and (chiral maps) their mirror images have only one row, that of the map with p &lt;= q. For the dual, exchange p and q, |V| and |F|, mV and mF, Pe and Tr, Op and iT; the columns with \* in their names are about the dual; all other columns are the same for the dual, or follow from it: every map in the columns Quot, Cover, ReflQuot, SmQuot and SmCov has to be replaced by its dual. "Y" means yes and "N" means no.
 
 A regular map is given by its automorphism group A = &lt;a,b,c&gt;, where a, b, c are involutions, ac = ca and a is not equal to c. Its vertices, edges and faces are the right cosets of &lt;b,c&gt;, &lt;a,c&gt; and &lt;a,b&gt;, two of them being incident if they intersect; R = ab is the rotation of a face and S = bc the rotation about a vertex, p = |R|, q = |S| and r = |abc|. A chiral map is given by its rotation group G = &lt;R,S&gt;. The dual map is (c,b,a), or (S,R) for a chiral map; the Petrie dual is (ac,b,c); the mirror image of a chiral map is (R^-1,S^-1). The operators in the column self are Du (dual), Pe (Petrie dual), Op = Du Pe Du = Pe Du Pe, Tr(M) = Pe(Du(M)) and iT(M) = Du(Pe(M)).
 
@@ -32,7 +32,7 @@ A regular map is given by its automorphism group A = &lt;a,b,c&gt;, where a, b, 
 
 **``self``**: The Wilson operators, other than the identity, that map the map to an isomorphic one, joined by "+": none, Du, Pe, Op, Tr+iT or Du+Pe+Op+Tr+iT. For the dual, exchange Pe and Op.
 
-**``|DuMi-class|``**: The number of maps in this row: 1 if the map is isomorphic to its dual, otherwise 2 (the map and its dual). The sum of this column is the number of maps in the sheet.
+**``|Du-class|``**: The number of maps in this row: 1 if the map is isomorphic to its dual, otherwise 2 (the map and its dual). The sum of this column is the number of maps in the sheet.
 
 **``Pe``**: The Petrie dual (faces and Petrie walks exchanged; same vertices and edges). If the map is outside the range of the census, only its orientability and genus are given, for example R1537 or N1; the same holds for the next three columns.
 
@@ -165,13 +165,3 @@ A regular map is given by its automorphism group A = &lt;a,b,c&gt;, where a, b, 
 **``C up to D, M``**: The number of chiral maps with a map, its mirror image and their duals counted once: the number of rows of the sheet Chiral.
 
 **``C with SmQuot``**: The number of pairs (as in C pairs) that have a direct smooth quotient.
-
-## Sheet OneEdge: the maps with one edge
-
-The columns that are not listed here are the same as in the sheets Orientable and Nonorientable.
-
-**``ID``**: The name RM[1;k] of the map in the census of rotary maps by edges, where k is 1, 2 or 3. The maps with one edge are on the sphere (RM[1;1] and its dual RM[1;2]) and on the projective plane (RM[1;3]). They are not included in the numbers of maps in the other sheets.
-
-**``ID*``**: The name of the dual map.
-
-**``O/N``**: "O" if the map is orientable and "N" if it is non-orientable.
