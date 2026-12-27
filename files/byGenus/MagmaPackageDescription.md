@@ -2,11 +2,15 @@
 
 This is a short description of the magma code that imports the database of all rotary maps (orientable reflexible, non-orientable reflexible and chiral) of genus between 2 and 1501 (for the orienatble maps) and 3 and 1502 (for non-orientable maps).
 
+**Warning.** The txt files of the package are read line by line by the magma code. They must not be changed, renamed, or opened and saved again by another program (such as a spreadsheet program or a text editor). To work with the data outside magma, use the excel spreadsheet from the web page, or a copy of these files.
+
+**Corrected version (December 2026).** The exponent groups of some non-orientable maps, and thus some values of ``SizeOfHoleClassOfNonOrientableMap``, were corrected, and ``SizeOfHoleClassOfChiralMap`` now returns the size of the class and not the order of the exponent group. The maps and their names are the same as before.
+
 ## Regular orientable maps
 
 * ``load "ImportOrientableReflexibleMapsGenus1501.mgm";``
 
-  Requires also: OrientableReflexibleGenus1501-rels.txt, OrientableReflexibleGenus1501-data.csv
+  Requires also: OrientableReflexibleGenus1501-rels.txt, OrientableReflexibleGenus1501-data.txt
 
   Loads the the reflexible (regular) maps on orientable surfaces of genus $g, 2\le g \le 1501$.
   For now, only the following commands are available.
@@ -20,8 +24,8 @@ This is a short description of the magma code that imports the database of all r
 
   * ``IDsOfReflexibleOrientableMapsOfGenus(g)``
 
-     For a positive integer g > 2, returns IDs for all non-orientable regular maps up to genus g,
-     including the IDs that end with "\*". When these IDs are passed to NonOrientableMapOfName(ID),
+     For an integer g with 2 \le g \le 1501, returns the IDs of all orientable regular maps of genus g,
+     including the IDs that end with "\*". When these IDs are passed to OrientableReflexibleMapOfName(ID),
      all maps of that genus are returned (including the duals). The IDs have the form "R\<g>.\<k>" where
      g is the genus of the map and k is the index of that map within all of that genus (up to duals). The ID of the dual of the map "R\<g>.\<k>" is denoted by "R\<g>.\<k>\*".
 
@@ -64,14 +68,13 @@ This is a short description of the magma code that imports the database of all r
 
   * ``SizeOfHoleClassOfReflexibleOrientableMap(ID)``
 
-     Given the name ID of a reflexible orientable map M of valence q, returns the number of multipliers t in Z_q^*
-     such that the t-hole-map of M is isomorphic to M.
+     The number of the maps that are a j-hole of the map with ID for some j coprime to the valence.
 
 ## Regular non-orientable maps
 
 * ``load "ImportNonOrientableMapsGenus1502.mgm";``
 
-   Requires also: NonorientableGenus1502-rels.txt, NonorientableGenus1502-data.csv
+   Requires also: NonorientableGenus1502-rels.txt, NonorientableGenus1502-data.txt
 
    Loads the regular (rotary) maps on non-orientable surfaces of genus $g, 3\le g \le 1502$.
    The following commands become available after loading:
@@ -85,7 +88,7 @@ This is a short description of the magma code that imports the database of all r
 
   * ``IDsOfNonOrientableMapsOfGenus(g)``
 
-     For a positive integer g > 2, returns IDs for all non-orientable regular maps up to genus g,
+     For a positive integer g > 2, returns the IDs of all non-orientable regular maps of genus g,
      including the IDs that end with "\*". When these IDs are passed to NonOrientableMapOfName(ID),
      all maps on that genus are returned (including the duals).
 
@@ -133,7 +136,7 @@ This is a short description of the magma code that imports the database of all r
 
 * ``load "ImportChiralMapsGenus1501.mgm";``
 
-   Requires also files: ChiralGenus1501-rels.txt, ChiralGenus1501-data.csv
+   Requires also files: ChiralGenus1501-rels.txt, ChiralGenus1501-data.txt
 
    Loads chiral rotary maps on orientable surfaces of genus $g, 2\le g \le 1501$.
    The following commands become available upon loading:
