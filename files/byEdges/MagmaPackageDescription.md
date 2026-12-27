@@ -16,11 +16,11 @@ This is a short description of the Magma code that imports the database of all r
 
   * ``NumberOfTwoStarPairs(n,k);``
 
-    For a $k$-th $2^*$-group $G$ of order $n$, returns the number of (isomorphism classes) of $2^*$-pairs $(x,g)$ generating $G$.
+    For the $k$-th $2^*$-group $G$ of order $n$, returns the number of (isomorphism classes) of $2^*$-pairs $(x,g)$ generating $G$.
 
   * ``TwoStarGroup(n,k);``
 
-    Returns the k-th $2^*$ group G of order n as a permutation group.
+    Returns the $k$-th $2^*$-group $G$ of order $n$ as a permutation group.
 
   * ``TwoStarPair(n,k,l);``
 
@@ -32,7 +32,7 @@ This is a short description of the Magma code that imports the database of all r
 
    Requires also: RegularMaps3kE.txt, RegularMaps3kEData.csv, RegularMaps3kEplaces.txt, PolyhedralRegMaps3kE.txt
 
-  Imports all fully regular maps (on orientable and on non-orientable surfaces) that have at leat 2 and at most 3000 edges. Upon executing this command, the following functions become available:
+  Imports all fully regular maps (on orientable and on non-orientable surfaces) that have at least 2 and at most 3000 edges. Upon executing this command, the following functions become available:
 
   * ``NumberOfRegularMaps(m)``
 
@@ -40,7 +40,7 @@ This is a short description of the Magma code that imports the database of all r
 
   * ``RegularMap(m,k);``
 
-    Returns the $k$-th regular maps on $m$ edges ($1 \le k \le$NumberOfRegularMaps(m)). More precisely, the magma command $G\langle a,b,c\rangle $:=RegularMap(m,k);
+    Returns the $k$-th regular map on $m$ edges ($1 \le k \le$NumberOfRegularMaps(m)). More precisely, the magma command $G\langle a,b,c\rangle $:=RegularMap(m,k);
     returns a finitely presented group $G$ with involutory generators $a,b$ and $c$ s.t. $a$ and  $c$ commute, and where $ab$ corresponds to a one-step rotation of a face and $bc$ to a one-step rotation around an incident vertex.
 
   * ``FPToPermMapABC(G);``
@@ -49,7 +49,7 @@ This is a short description of the Magma code that imports the database of all r
 
   * ``IsOrientableRegularMap(m,k);``
 
-    Returns true or false depending on whether RegularMap(m,k) is oriantable.
+    Returns true or false depending on whether RegularMap(m,k) is orientable.
 
   * ``GenusOfRegularMap(m,k);``
 
@@ -73,7 +73,7 @@ This is a short description of the Magma code that imports the database of all r
 
   * ``StabilityOfRegularMap(m,k);``
 
-    Returns a string that indicates which non-trivial Wilson operators the map RegularMap(m,k) is invariant under. These strings are: "none", "Du", "Pe", "Op", "Tr+iT", and "Du+Pe+Op+Tr+iT". Here Du refers to the dual operator, Pe refers to the Petrie operator, Op refers to the opposite (the composition of the Petrie, Dual and Petrie, in that order, which is the same as the composition of the Dual, the Petrie and the Dual, in that order), Tr refers to the Petrie of the Dual, and iTs refers to the inverse of Tr (which is the same as the Daul of the Petrie).
+    Returns a string that indicates which non-trivial Wilson operators the map RegularMap(m,k) is invariant under. These strings are: "none", "Du", "Pe", "Op", "Tr+iT", and "Du+Pe+Op+Tr+iT". Here Du refers to the dual operator, Pe refers to the Petrie operator, Op refers to the opposite (the composition of the Petrie, Dual and Petrie, in that order, which is the same as the composition of the Dual, the Petrie and the Dual, in that order), Tr refers to the Petrie of the Dual, and iT refers to the inverse of Tr (which is the same as the Dual of the Petrie).
 
   * ``IndexOfExponentGroupOfRegularMap(m,k);``
 
@@ -135,7 +135,7 @@ This is a short description of the Magma code that imports the database of all r
 
     Returns a boolean depending on whether the ChiralMap(m,k) is polyhedral or not (a map is polyhedral provided that its skeleton is a simple graph and that every two distinct faces meet in a vertex, an edge, or they don't meet at all).
 
-## Large Orienatble regular (reflexible) maps with the number of edges between 3001 and 6000
+## Large orientable regular (reflexible) maps with the number of edges between 3001 and 6000
 
 * ``load "ImportLargeRegularOrientedMaps.mgm";``
 
@@ -167,7 +167,7 @@ This is a short description of the Magma code that imports the database of all r
 
   * ``MultiplicityOfOrientableRegularMap(m,k);``
 
-    Returns $[m_V,m_F]$ where $m_V$ is the number of parallel edges between two adjacent vertices of OrientableRegularMap(m,k) and mF is the number of edges shared by two adjacent faces.
+    Returns $[m_V,m_F]$ where $m_V$ is the number of parallel edges between two adjacent vertices of OrientableRegularMap(m,k) and $m_F$ is the number of edges shared by two adjacent faces.
 
   * ``RStoABC(G);``
   
