@@ -3,6 +3,7 @@ from mistletoe.html_renderer import HtmlRenderer
 from mistletoe.latex_renderer import LaTeXRenderer
 import os
 import shutil
+from html import escape
 
 class MathJaxRenderer(HtmlRenderer, LaTeXRenderer):
   def __init__(self, **kwargs):
@@ -32,12 +33,20 @@ class MathJaxRenderer(HtmlRenderer, LaTeXRenderer):
     return super().render_document(token) + self.mathjax_src
 
 
+def Title(path: str):
+  """The title of the html page (shown in the browser tab): the first heading of the markdown file."""
+  with open(path, "rt") as fin:
+    for line in fin:
+      if line.startswith("# "): return line[2:].strip().replace("\\", "")
+  return "Rotary Maps"
+
+
 def CreateHtml(path: str):
   with open(path, "rt") as fin: rendered = mistletoe.markdown(fin, MathJaxRenderer)
   newFile = ".".join(path.split(".")[:-1])+".html";
   # print(f"Creating for {newFile}. Content length: {len(rendered)}")
   with open(newFile, "wt") as fout: 
-    fout.write(f"""<!DOCTYPE html><html class="gist"><head><link rel="stylesheet" href="https://primozpotocnik.github.io/RotaryMaps/github-css.css"></head><body class="markdown-body">{rendered}</body></html>""")
+    fout.write(f"""<!DOCTYPE html><html lang="en" class="gist"><head><meta charset="utf-8"><title>{escape(Title(path))}</title><link rel="stylesheet" href="https://primozpotocnik.github.io/RotaryMaps/github-css.css"></head><body class="markdown-body">{rendered}</body></html>""")
 
 
 def Walk(path: str):

@@ -16,48 +16,58 @@
     </div>
     <div class="container-xl mt-5 px-sm-5">
       <p>
-        During a workshop on Symmetries of discrete structures in Kranjska Gora in 2022, Marston Conder suggested that it would be worth extending his <a href="https://www.math.auckland.ac.nz/~conder/">census</a> of rotary maps of small genus (that went up to genus 301). To do that, an extension of the census of rotary maps on up to 1500/3000 edges in the non-orientable/orientable case (constructed by <strong>Pablo Spiga</strong>, <strong>Gabriel Verret</strong> and <strong>Primož Potočnik</strong> in 2014) would be useful. Using the same mathematical ideas, but improving and optimising some of the algorithms, we obtained a complete list of rotary maps (both chiral as well as fully regular) on <strong> up to 6000 edges in the orientable case</strong>, and <strong>up to 3000 edges in the non-orientable case</strong>. With some extra work (dealing with the maps of some particular valencies and face-lengths), we obtained all rotary maps on surfaces of <strong>genus up to 1501 in the orientable case</strong> and up to <strong>1502 in the non-orientable case</strong>.
+        During a workshop on Symmetries of discrete structures in Kranjska Gora in 2022, Marston Conder suggested that it would be worth extending his <a href="https://www.math.auckland.ac.nz/~conder/">census</a> of rotary maps of small genus (which went up to genus 301 in the orientable case and up to genus 602 in the non-orientable case). For that, an extension of the census of rotary maps on up to 3000 edges in the orientable case and up to 1500 edges in the non-orientable case (constructed by <strong>Primož Potočnik</strong>, <strong>Pablo Spiga</strong> and <strong>Gabriel Verret</strong> in 2014) would be useful. Using the same mathematical ideas, but improving and optimising some of the algorithms, we obtained a complete list of rotary maps (both chiral and regular; regular maps are also called <em>fully regular</em> or <em>reflexible</em>) on <strong>up to 6000 edges in the orientable case</strong>, and <strong>up to 3000 edges in the non-orientable case</strong>. With some extra work (dealing with the maps of some particular valencies and face-lengths), we obtained all rotary maps on surfaces of <strong>genus 2 to 1501 in the orientable case</strong>, and of <strong>genus 3 to 1502 in the non-orientable case</strong>.
       </p>
       <p>
         <h3>Census by genus</h3>
-        Some basic information about the rotary maps of these genera are stored in the <strong>excel file</strong> below (see <a href="files/byGenus/ColumnDescription_2-1501.html">here</a> for the explanation of the column labels):
+        Some basic information about the rotary maps of these genera is stored in the <strong>Excel file</strong> below (see <a href="files/byGenus/ColumnDescription_2-1501.html">here</a> for an explanation of the column labels):
       </p>
         <ul>
-          <li>Excel spreadsheet of <a href="files/byGenus/ByGenus_2-1501.xlsx">all rotary maps</a> (35.8MB), with separate sheets for the regular orientable maps of genus between 2 and 1501, the regular non-orientable maps of genus between 3 and 1502, the chiral maps of genus between 2 and 1501, and the numbers of maps of each genus</li>
+          <li>Excel spreadsheet of <a href="files/byGenus/ByGenus_2-1501.xlsx">all rotary maps</a> (35.8 MB), with separate sheets for the regular orientable maps of genus 2 to 1501, the regular non-orientable maps of genus 3 to 1502, the chiral maps of genus 2 to 1501, and the numbers of maps of each genus</li>
         </ul>
       <p>
-        The actual maps are given as a <strong>magma package</strong>, which is available for <a href="files/byGenus/RotaryMapsByGenus.zip">download</a> as a <strong>zipped file</strong> (11 MB). 
-        The functionalities of the magma package are described in a <a href="files/byGenus/MagmaPackageDescription.html">text file</a>.
+        The maps themselves are given as a <strong>Magma package</strong>, which is available for <a href="files/byGenus/RotaryMapsByGenus.zip">download</a> as a <strong>zipped file</strong> (11.0 MB).
+        The functions of the package are described in <a href="files/byGenus/MagmaPackageDescription.html">this file</a>.
       </p>
       <p>
         <h3>Census by the number of edges</h3> 
-        Some basic information about the rotary maps with at most 3000 edges (at most 6000 edges in the orientable case) are stored in the <strong>excel files</strong> below (see <a href="files/byEdges/ColumnDescription_1-6000.html">here</a> for the explanation of the column labels):
+        Some basic information about the rotary maps with at most 3000 edges (at most 6000 edges in the orientable case) is stored in the <strong>Excel files</strong> below (see <a href="files/byEdges/ColumnDescription_1-6000.html">here</a> for an explanation of the column labels):
       </p>
         <ul>
-          <li>Excel spreadsheet of <a href="files/byEdges/RegularMaps_1-3000.xlsx">fully regular maps</a> with at most 3000 edges (31.6 MB)</li>
+          <li>Excel spreadsheet of <a href="files/byEdges/RegularMaps_1-3000.xlsx">regular maps</a> with at most 3000 edges (31.6 MB)</li>
           <li>Excel spreadsheet of <a href="files/byEdges/ChiralMaps_1-6000.xlsx">chiral maps</a> with at most 6000 edges (23.9 MB)</li>
-          <li>Excel spreadsheet of <a href="files/byEdges/OrientableRegularMaps_3001-6000.xlsx">large regular orientable maps</a> with at least 3001 and at most 6000 edges, with the same columns (47.0 MB)</li>
+          <li>Excel spreadsheet of <a href="files/byEdges/OrientableRegularMaps_3001-6000.xlsx">large regular orientable maps</a> with at least 3001 and at most 6000 edges, with the same columns as the spreadsheet of regular maps (47.0 MB)</li>
         </ul>
       <p>
-        The actual maps are given as <strong>magma packages</strong>, which are available for download as <strong>zipped files</strong> at the following links:
+        The maps themselves are given as <strong>Magma packages</strong>, which are available for download as <strong>zipped files</strong> at the following links:
       </p> 
         <ul>
-          <li><a href="files/byEdges/RegularMaps.zip">Fully regular maps</a> with at least 2 and at most 3000 edges, and at most 6000 edges in the orientable case (27.7 MB)</li>
+          <li><a href="files/byEdges/RegularMaps.zip">Regular maps</a> with at least 2 edges, and at most 6000 edges in the orientable case or at most 3000 edges in the non-orientable case (27.7 MB)</li>
           <li><a href="files/byEdges/ChiralMaps.zip">Chiral maps</a> with at least 2 and at most 6000 edges (17.1 MB)</li> 
-          <li><a href="https://users.fmf.uni-lj.si/potocnik/RotaryMapsExtended/LargeRegularOrientedMaps.zip">All 2*-groups</a> of order at most 12000. This zipped file contains also an earlier package for the orientable regular maps with at least 3001 and at most 6000 edges, which is no longer needed (3.88 GB)</li>
         </ul>
       <p>
-        The functionalities of the magma package are described in <a href="files/byEdges/MagmaPackageDescription.html">this file</a>.
+        The functions of these packages are described in <a href="files/byEdges/MagmaPackageDescription.html">this file</a>.
       </p>
       <p>
         <h3>Census of the skeletons</h3>
-        We have also computed the skeletons (underlying graphs) of all rotary maps having at most 3000 edges. We provide an <strong>excel file</strong> with one sheet for the skeletons of all rotary maps, and one for the skeletons of polyhedral rotary maps (see <a href="files/skeletons/ColumnDescription_1-3000.html">here</a> for the explanation of the column labels):
+        We have also computed the skeletons (underlying graphs) of all rotary maps with at most 3000 edges. We provide an <strong>Excel file</strong> with one sheet for the skeletons of all rotary maps and one for the skeletons of polyhedral rotary maps (see <a href="files/skeletons/ColumnDescription_1-3000.html">here</a> for an explanation of the column labels):
       </p>
         <ul>
           <li>Excel spreadsheet of <a href="files/skeletons/Skeletons_1-3000.xlsx">skeletons of all rotary maps</a> with at most 3000 edges (5.9 MB)</li>
         </ul>
       <p>
-        The skeleton graphs can be explicitly constructed within the magma package available for <a href="files/skeletons/Skeletons.zip">download</a> in a zipped file (42.6 MB). The functionalities of the magma package are described in the <a href="files/byEdges/MagmaPackageDescription.html">description file</a> for the census by the number of edges.
+        The skeletons themselves are given as a <strong>Magma package</strong>, which is available for <a href="files/skeletons/Skeletons.zip">download</a> as a <strong>zipped file</strong> (42.6 MB). The package is described in the <a href="files/byEdges/MagmaPackageDescription.html">description file</a> for the census by the number of edges.
+      </p>
+      <h3>How to cite</h3>
+      <p>
+        Please cite the census by citing this webpage, together with the date of access. For example:
+      </p>
+        <ul>
+          <li>M. Conder and P. Potočnik, <em>Census of rotary maps by genus and number of edges</em>, https://rotarymaps.graphsym.net, accessed on 27 December 2026.</li>
+        </ul>
+      <h3>Last update</h3>
+      <p>
+        On <strong>27 December 2026</strong>, all spreadsheets were replaced by new ones, with additional columns (for example, the composition factors of the automorphism groups and the names of the skeletons) and with new descriptions of the columns. Some minor errors in the spreadsheets and in the Magma packages were corrected: the data of 34 chiral maps with 6000 edges were missing, the data of 54 regular maps were incomplete, and some of the values telling whether a chiral map is polytopal or polyhedral, as well as some of the sizes of the hole classes in the package by genus, were wrong. The package of regular maps now also contains the orientable maps with 3001 to 6000 edges, and the package of skeletons is smaller and loads faster. The maps and their names have not changed.
       </p>
     </div>
     <div class="mt-5 p-4 bg-dark text-white text-center whitenoise shadow">
