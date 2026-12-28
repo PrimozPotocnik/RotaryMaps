@@ -26,9 +26,12 @@
           <li>Excel spreadsheet of <a href="files/byGenus/ByGenus_2-1501.xlsx">all rotary maps</a> (35.8 MB), with separate sheets for the regular orientable maps of genus 2 to 1501, the regular non-orientable maps of genus 3 to 1502, the chiral maps of genus 2 to 1501, and the numbers of maps of each genus</li>
         </ul>
       <p>
-        The maps themselves are given as a <strong>Magma package</strong>, which is available for <a href="files/byGenus/RotaryMapsByGenus.zip">download</a> as a <strong>zipped file</strong> (11.0 MB).
-        The functions of the package are described in <a href="files/byGenus/MagmaPackageDescription.html">this file</a>.
+        The maps themselves are given as a package for <strong>Magma</strong> and as a package for <strong>GAP</strong>, with the same maps and the same functions, so that only one of them is needed. The GAP package was tested with GAP 4.12, and it does not need any other package of GAP. Both are available for download as <strong>zipped files</strong>:
       </p>
+        <ul>
+          <li><a href="files/byGenus/RotaryMapsByGenus.zip">Magma package</a> (11.0 MB), described in <a href="files/byGenus/MagmaPackageDescription.html">this file</a></li>
+          <li><a href="files/byGenus/RotaryMapsByGenusGAP.zip">GAP package</a> (11.0 MB), described in <a href="files/byGenus/GapPackageDescription.html">this file</a></li>
+        </ul>
       <p>
         <h3>Census by the number of edges</h3> 
         Some basic information about the rotary maps with at most 3000 edges (at most 6000 edges in the orientable case) is stored in the <strong>Excel files</strong> below (see <a href="files/byEdges/ColumnDescription_1-6000.html">here</a> for an explanation of the column labels):
@@ -39,14 +42,14 @@
           <li>Excel spreadsheet of <a href="files/byEdges/OrientableRegularMaps_3001-6000.xlsx">large regular orientable maps</a> with at least 3001 and at most 6000 edges, with the same columns as the spreadsheet of regular maps (47.0 MB)</li>
         </ul>
       <p>
-        The maps themselves are given as <strong>Magma packages</strong>, which are available for download as <strong>zipped files</strong> at the following links:
+        The maps themselves are given as packages for <strong>Magma</strong> and as packages for <strong>GAP</strong>, again with the same maps and the same functions. They are available for download as <strong>zipped files</strong> at the following links:
       </p> 
         <ul>
-          <li><a href="files/byEdges/RegularMaps.zip">Regular maps</a> with at least 2 edges, and at most 6000 edges in the orientable case or at most 3000 edges in the non-orientable case (27.7 MB)</li>
-          <li><a href="files/byEdges/ChiralMaps.zip">Chiral maps</a> with at least 2 and at most 6000 edges (17.1 MB)</li> 
+          <li>Regular maps with at least 2 edges, and at most 6000 edges in the orientable case or at most 3000 edges in the non-orientable case: <a href="files/byEdges/RegularMaps.zip">Magma package</a> (27.7 MB) or <a href="files/byEdges/RegularMapsGAP.zip">GAP package</a> (27.7 MB)</li>
+          <li>Chiral maps with at least 2 and at most 6000 edges: <a href="files/byEdges/ChiralMaps.zip">Magma package</a> (17.1 MB) or <a href="files/byEdges/ChiralMapsGAP.zip">GAP package</a> (17.1 MB)</li> 
         </ul>
       <p>
-        The functions of these packages are described in <a href="files/byEdges/MagmaPackageDescription.html">this file</a>.
+        The functions of these packages are described in <a href="files/byEdges/MagmaPackageDescription.html">this file</a> for Magma and in <a href="files/byEdges/GapPackageDescription.html">this file</a> for GAP.
       </p>
       <p>
         <h3>Census of the skeletons</h3>
@@ -56,7 +59,7 @@
           <li>Excel spreadsheet of <a href="files/skeletons/Skeletons_1-3000.xlsx">skeletons of all rotary maps</a> with at most 3000 edges (5.9 MB)</li>
         </ul>
       <p>
-        The skeletons themselves are given as a <strong>Magma package</strong>, which is available for <a href="files/skeletons/Skeletons.zip">download</a> as a <strong>zipped file</strong> (42.6 MB). The package is described in the <a href="files/byEdges/MagmaPackageDescription.html">description file</a> for the census by the number of edges.
+        The skeletons themselves are available for download as a <a href="files/skeletons/Skeletons.zip">Magma package</a> (42.6 MB) or as a <a href="files/skeletons/SkeletonsGAP.zip">GAP package</a> (42.6 MB). The packages are described in the description files for the census by the number of edges, for <a href="files/byEdges/MagmaPackageDescription.html">Magma</a> and for <a href="files/byEdges/GapPackageDescription.html">GAP</a>.
       </p>
       <h3>How to cite</h3>
       <p>
@@ -67,7 +70,7 @@
         </ul>
       <h3>Last update</h3>
       <p>
-        On <strong>27 December 2026</strong>, all spreadsheets were replaced by new ones, with additional columns (for example, the composition factors of the automorphism groups and the names of the skeletons) and with new descriptions of the columns. Some minor errors in the spreadsheets and in the Magma packages were corrected: the data of 34 chiral maps with 6000 edges were missing, the data of 54 regular maps were incomplete, and some of the values telling whether a chiral map is polytopal or polyhedral, as well as some of the sizes of the hole classes in the package by genus, were wrong. The package of regular maps now also contains the orientable maps with 3001 to 6000 edges, and the package of skeletons is smaller and loads faster. The maps and their names have not changed.
+        On <strong>28 December 2026</strong>, packages for GAP were added, with the same maps and the same functions as the packages for Magma. On <strong>27 December 2026</strong>, all spreadsheets were replaced by new ones, with additional columns (for example, the composition factors of the automorphism groups and the names of the skeletons) and with new descriptions of the columns. Some minor errors in the spreadsheets and in the Magma packages were corrected: the data of 34 chiral maps with 6000 edges were missing, the data of 54 regular maps were incomplete, and some of the values telling whether a chiral map is polytopal or polyhedral, as well as some of the sizes of the hole classes in the package by genus, were wrong. The package of regular maps now also contains the orientable maps with 3001 to 6000 edges, and the package of skeletons is smaller and loads faster. The maps and their names have not changed.
       </p>
     </div>
     <div class="mt-5 p-4 bg-dark text-white text-center whitenoise shadow">
