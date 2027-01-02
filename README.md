@@ -1,2 +1,2 @@
 # RotaryMaps
-Homepage with the census of rotary maps - extended
+Homepage with the extended census of rotary maps

@@ -2,7 +2,7 @@
 
 This is a short description of the GAP packages that import the database of all rotary maps (regular maps on orientable and non-orientable surfaces as well as chiral maps) with at least 2 and at most 3000 edges (up to 6000 edges in the orientable case). Regular maps are also called fully regular or reflexible.
 
-The maps are the same as in the Magma packages, and the packages read the same txt files. The functions have the same names as in the Magma packages, and they return the same values, except that Sk, PlhSk, PlhOgenus, PlhNgenus and PlhCgenus are functions here and not sequences (see the last section). No other package of GAP is needed. The code was tested with GAP 4.12.
+The maps are the same as in the Magma packages, and the packages read the same txt files. The functions have the same names as in the Magma packages, and they return the same values, except that Sk, PlhSk, PlhOgenus, PlhNgenus and PlhCgenus are functions here and not sequences (see the last section). No other GAP package is needed. The code was tested with GAP 4.12.
 
 **Warning.** The txt files of the packages must not be changed, renamed, or opened and saved again by another program (such as a spreadsheet program or a text editor), since the GAP code finds the maps by their positions in the files.
 
@@ -79,7 +79,7 @@ gap> [ Size(P), Order(a*b), Order(b*c), Order(a*b*c) ];
 
   * ``StabilityOfRegularMap(m,k);``
 
-    Returns a string that indicates which non-trivial Wilson operators the map RegularMap(m,k) is invariant under. These strings are: "none", "Du", "Pe", "Op", "Tr+iT", and "Du+Pe+Op+Tr+iT". Here Du refers to the dual operator, Pe refers to the Petrie operator, Op refers to the opposite (the composition of the Petrie, Dual and Petrie, in that order, which is the same as the composition of the Dual, the Petrie and the Dual, in that order), Tr refers to the Petrie of the Dual, and iT refers to the inverse of Tr (which is the same as the Dual of the Petrie).
+    Returns a string that indicates which non-trivial Wilson operators the map RegularMap(m,k) is invariant under. These strings are: "none", "Du", "Pe", "Op", "Tr+iT", and "Du+Pe+Op+Tr+iT". Here Du refers to the dual operator, Pe refers to the Petrie operator, Op refers to the opposite (the composition of the Petrie, the Dual and the Petrie, in that order, which is the same as the composition of the Dual, the Petrie and the Dual, in that order), Tr refers to the Petrie of the Dual, and iT refers to the inverse of Tr (which is the same as the Dual of the Petrie).
 
   * ``IndexOfExponentGroupOfRegularMap(m,k);``
 
@@ -152,7 +152,7 @@ gap> [ Size(P), Order(a*b), Order(b*c), Order(a*b*c) ];
 
   * ``NumberOfSk(n);``
 
-    Returns the number of the graphs Sk(n,i) on $n$ vertices.
+    Returns the number of graphs Sk(n,i) on $n$ vertices.
 
   * ``Sk(n,i);``
 
@@ -164,7 +164,7 @@ gap> [ Size(P), Order(a*b), Order(b*c), Order(a*b*c) ];
 
   * ``NumberOfPlhSk(n);``
 
-    Returns the number of the graphs PlhSk(n,i) on $n$ vertices.
+    Returns the number of graphs PlhSk(n,i) on $n$ vertices.
 
   * ``PlhSk(n,i);``
 

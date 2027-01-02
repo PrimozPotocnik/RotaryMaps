@@ -2,7 +2,7 @@
 
 This is a short description of the GAP code that imports the database of all rotary maps (orientable regular, non-orientable regular and chiral) of genus between 2 and 1501 (for the orientable maps) and between 3 and 1502 (for the non-orientable maps). Regular maps are also called fully regular or reflexible; the latter word is used in the names of some of the files and functions.
 
-The maps are the same as in the Magma package, and the package reads the same txt files. The functions have the same names as in the Magma package, and they return the same values. No other package of GAP is needed. The code was tested with GAP 4.12.
+The maps are the same as in the Magma package, and the package reads the same txt files. The functions have the same names as in the Magma package, and they return the same values. No other GAP package is needed. The code was tested with GAP 4.12.
 
 **Warning.** The txt files of the package are read line by line by the GAP code. They must not be changed, renamed, or opened and saved again by another program (such as a spreadsheet program or a text editor). To work with the data outside GAP, use the Excel spreadsheet from the web page, or a copy of these files.
 

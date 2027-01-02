@@ -49,7 +49,7 @@ This is a short description of the Magma packages that import the database of al
 
   * ``StabilityOfRegularMap(m,k);``
 
-    Returns a string that indicates which non-trivial Wilson operators the map RegularMap(m,k) is invariant under. These strings are: "none", "Du", "Pe", "Op", "Tr+iT", and "Du+Pe+Op+Tr+iT". Here Du refers to the dual operator, Pe refers to the Petrie operator, Op refers to the opposite (the composition of the Petrie, Dual and Petrie, in that order, which is the same as the composition of the Dual, the Petrie and the Dual, in that order), Tr refers to the Petrie of the Dual, and iT refers to the inverse of Tr (which is the same as the Dual of the Petrie).
+    Returns a string that indicates which non-trivial Wilson operators the map RegularMap(m,k) is invariant under. These strings are: "none", "Du", "Pe", "Op", "Tr+iT", and "Du+Pe+Op+Tr+iT". Here Du refers to the dual operator, Pe refers to the Petrie operator, Op refers to the opposite (the composition of the Petrie, the Dual and the Petrie, in that order, which is the same as the composition of the Dual, the Petrie and the Dual, in that order), Tr refers to the Petrie of the Dual, and iT refers to the inverse of Tr (which is the same as the Dual of the Petrie).
 
   * ``IndexOfExponentGroupOfRegularMap(m,k);``
 
